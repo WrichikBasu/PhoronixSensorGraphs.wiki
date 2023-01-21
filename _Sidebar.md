@@ -1,4 +1,0 @@
- - [Home](https://github.com/WrichikBasu/PhoronixSensorGraphs/wiki)
- - [Required libraries](https://github.com/WrichikBasu/PhoronixSensorGraphs/wiki/Required-Libraries)
- - [Quick Usage Guide](https://github.com/WrichikBasu/PhoronixSensorGraphs/wiki/Quick-usage-guide)
- - Advanced usage guide
