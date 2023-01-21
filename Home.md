@@ -1,0 +1,1 @@
+PhoronixSensorGraphs will help you to graph the sensor data collected by the Phoronix Test Suite (PTS) during a stress test. The results-viewer of that comes with PTS is buggy, and does not display all the data points if the stress test has been running for some time. This repo attempts to solve that issue so that you can easily view how your system performed under a stress test.
